@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ثلاث سنين من الحكاية</title>
+<meta name="description" content="صفحة ذكرى سنوية: خط زمن للذكريات، صور، رسالة، ولحن.">
+<meta name="theme-color" content="#0d1014">
+<meta property="og:title" content="ثلاث سنين من الحكاية">
+<meta property="og:description" content="خط زمن للذكريات، صور، رسالة، ولحن — هدية ذكرى سنوية.">
+<meta property="og:image" content="photos/hero.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23c8a45a' d='M12 1.5l2.2 7.3 7.3 2.2-7.3 2.2L12 20.5l-2.2-7.3L2.5 11l7.3-2.2z'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/amiri-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-locked">
+
+<div class="demo-badge">نموذج تجريبي</div>
+
+<!-- ============ شاشة الكود ============ -->
+<section class="gate" id="gate">
+  <div class="gate-glow" aria-hidden="true"></div>
+  <div class="gate-frame">
+    <p class="gate-eyebrow">صفحة خاصة</p>
+    <h1 class="gate-title">أدخل الكود</h1>
+    <p class="gate-sub">الكود اللي وصلك في الرسالة بيفتح الحكاية</p>
+    <form id="gate-form" class="gate-form" autocomplete="off">
+      <label class="sr-only" for="pw">الكود</label>
+      <input id="pw" class="gate-input" type="password" inputmode="numeric" placeholder="••••" autocomplete="off" enterkeyhint="go">
+      <button class="gate-btn" type="submit">افتح</button>
+    </form>
+    <p class="gate-error" id="gate-error" role="alert" aria-live="polite"></p>
+    <p class="gate-hint">الكود للتجربة: <strong>2024</strong></p>
+  </div>
+</section>
+
+<!-- ============ الموقع ============ -->
+<main id="site" hidden>
+
+  <header class="hero">
+    <div class="hero-photo" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="eyebrow">ذكرى سنوية</p>
+      <h1 class="hero-title">ثلاث سنين<br><em>من الحكاية</em></h1>
+      <p class="hero-sub">سلمى و عمر — من آخر يوم في ٢٠٢٣، والحكاية لسه بتكبر.</p>
+
+      <div class="counter">
+        <span class="counter-num" id="days">—</span>
+        <span class="counter-lbl">يوم مع بعض</span>
+      </div>
+
+      <div class="next-anniv">
+        <span id="next-label">فاضل —</span>
+        <span class="dot" aria-hidden="true">•</span>
+        <span>٣ سنين في ٣١ ديسمبر</span>
+      </div>
+    </div>
+    <a class="scroll-cue" href="#timeline" aria-label="انزل للحكاية"><span></span></a>
+  </header>
+
+  <section class="section timeline-section" id="timeline">
+    <div class="section-head reveal">
+      <p class="kicker">خط الزمن</p>
+      <h2>أربع محطات</h2>
+      <p class="lede">كل سنة خدت مننا حاجة، ورجّعتلنا أحلى منها.</p>
+    </div>
+
+    <ol class="timeline">
+      <li class="tl-item reveal">
+        <span class="tl-year">٢٠٢٣</span>
+        <div class="tl-card">
+          <h3>آخر يوم في السنة</h3>
+          <p>اتقابلنا في حفلة صحاب، وقعدنا نتكلم لحد ما الدنيا صبحت. ماحدناش كان فاكر إن الليلة دي هتبقى البداية.</p>
+        </div>
+      </li>
+
+      <li class="tl-item reveal">
+        <span class="tl-year">٢٠٢٤</span>
+        <div class="tl-card">
+          <h3>أول سنة</h3>
+          <p>سافرنا، اتخانقنا، واتصالحنا، وعرفنا إننا بنكمّل بعض بالطريقة اللي مبتتشرحش.</p>
+          <figure class="tl-photo">
+            <img src="photos/p1.jpg" alt="جسر مضيء في الليل" loading="lazy">
+            <figcaption>أول رحلة — الكورنيش بالليل</figcaption>
+          </figure>
+        </div>
+      </li>
+
+      <li class="tl-item reveal">
+        <span class="tl-year">٢٠٢٥</span>
+        <div class="tl-card">
+          <h3>بيتنا الصغير</h3>
+          <p>أول مفتاح، أول كنبة، وأول قعدة على الأرض بنضحك على الأكل اللي احترق.</p>
+          <figure class="tl-photo">
+            <img src="photos/p2.jpg" alt="قاعة مقهى هادية" loading="lazy">
+            <figcaption>قهوتنا الصبح — نفس الترابيزة كل جمعة</figcaption>
+          </figure>
+        </div>
+      </li>
+
+      <li class="tl-item reveal">
+        <span class="tl-year">٢٠٢٦</span>
+        <div class="tl-card">
+          <h3>السنة دي</h3>
+          <p>كل حاجة بقت أهدى، وأحلى. وقررنا إن الذكرى بتاعتنا تبقى كل آخر يوم في السنة.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section gallery-section">
+    <div class="section-head reveal">
+      <p class="kicker">صور</p>
+      <h2>لحظات معلّقة</h2>
+      <p class="lede">دوس على أي صورة تشوفها بلونها.</p>
+    </div>
+    <div class="gallery">
+      <figure class="shot reveal"><img src="photos/p3.jpg" alt="شاطئ هادي وقت الغروب" loading="lazy"><figcaption>الشاطئ اللي مش بنملّ منه</figcaption></figure>
+      <figure class="shot reveal"><img src="photos/p4.jpg" alt="بحر هادي في يوم غائم" loading="lazy"><figcaption>يوم سِبنا الدنيا ورا</figcaption></figure>
+      <figure class="shot reveal"><img src="photos/p6.jpg" alt="شخص بدراجة على طريق طويل" loading="lazy"><figcaption>طريقنا المفضل</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="section letter-section">
+    <div class="letter reveal">
+      <p class="letter-date">٣١ ديسمبر ٢٠٢٦</p>
+      <h2>عمر،</h2>
+      <p>ثلاث سنين عدّوا، وأنا لسه بحس إن الحكاية لسه في أولها. اتعلمت منك إن الحب مش كلام كبير، هو تفاصيل صغيرة بتتكرر كل يوم: القهوة اللي بتعملها وانت لسه نص نايم، والرسالة اللي بتبعتلي قبل ما تنام.</p>
+      <p>السنة دي حبيت أعملك حاجة تشبهنا: صفحة فيها حكايتنا بالترتيب، عشان لو نسينا يوم، نرجع نفتكر إحنا وصلنا إزاي.</p>
+      <p>كل سنة وإنت أقرب، وكل ذكرى وإحنا أحسن.</p>
+      <p class="letter-sign">— سلمى</p>
+    </div>
+  </section>
+
+  <section class="section player-section">
+    <div class="player reveal">
+      <div class="player-head">
+        <p class="player-eyebrow">لحن الذكرى</p>
+        <h2 class="player-title">لحن هادي</h2>
+        <p class="player-meta">دوس تشغيل واقرا الرسالة تاني</p>
+      </div>
+      <div class="player-row">
+        <button class="play-btn" id="play" type="button" aria-label="تشغيل اللحن">
+          <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+        </button>
+        <div class="player-track">
+          <div class="bar" id="bar" role="slider" tabindex="0" aria-label="شريط التقدم" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="bar-fill" id="bar-fill"></div>
+          </div>
+          <div class="player-times"><span id="t-cur">0:00</span><span id="t-dur">0:00</span></div>
+        </div>
+      </div>
+      <audio id="audio" src="song.mp3" preload="metadata" loop></audio>
+    </div>
+  </section>
+
+  <section class="section closing-section">
+    <div class="closing reveal">
+      <p class="closing-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="#c8a45a"><path d="M12 1.5l2.2 7.3 7.3 2.2-7.3 2.2L12 20.5l-2.2-7.3L2.5 11l7.3-2.2z"/></svg></p>
+      <p class="closing-line">كل ذكرى وإحنا مع بعض</p>
+      <p class="closing-from">سلمى و عمر — ٢٠٢٣ / ٢٠٢٦</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p class="demo-note">نموذج تجريبي — الأسماء والصور للعرض فقط</p>
+    <!-- credit: امسح السطر اللي تحت لو مش عايز الاسم يظهر -->
+    <p class="credit">Made by Mohamed Abdelbaky</p>
+  </footer>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
